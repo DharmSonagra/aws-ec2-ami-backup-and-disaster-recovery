@@ -188,14 +188,23 @@ This confirmed that the AMI contained the operating system, installed Apache sof
 - How to perform basic server backup and recovery.
 - How to test website availability after recovery.
 
+#Original-Ec2-Instance
 
 ![Original EC2 Instance](images/originalec2.png)
 
+#Original Website
+
 ![Original Website](images/originalwebsite.png)
+
+#AMI
 
 ![AMI Available](images/ami.png)
 
+#Recovered Instance
+
 ![Recovered EC2 Instance](images/ec2recover.png)
+
+#Recovered Website
 
 ![Recovered Website](images/recoveredwebsite.png)
 
