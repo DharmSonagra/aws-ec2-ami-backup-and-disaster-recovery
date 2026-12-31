@@ -188,19 +188,17 @@ This confirmed that the AMI contained the operating system, installed Apache sof
 - How to perform basic server backup and recovery.
 - How to test website availability after recovery.
 
-Display screenshots in this README using:
 
-```markdown
 ![Original EC2 Instance](images/originalec2.png)
 
-![Original Website](screenshots/04-original-website.png)
+![Original Website](images/originalwebsite.png)
 
-![AMI Available](screenshots/06-ami-available.png)
+![AMI Available](images/ami.png)
 
-![Recovered EC2 Instance](screenshots/07-recovered-ec2-instance.png)
+![Recovered EC2 Instance](images/ec2recover.png)
 
-![Recovered Website](screenshots/08-recovered-website.png)
-```
+![Recovered Website](images/recoveredwebsite.png)
+
 
 ## Important AWS Concepts
 
