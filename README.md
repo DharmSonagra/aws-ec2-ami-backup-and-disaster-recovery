@@ -191,7 +191,7 @@ This confirmed that the AMI contained the operating system, installed Apache sof
 Display screenshots in this README using:
 
 ```markdown
-![Original EC2 Instance](screenshots/01-original-ec2-instance.png)
+![Original EC2 Instance](images/originalec2.png)
 
 ![Original Website](screenshots/04-original-website.png)
 
